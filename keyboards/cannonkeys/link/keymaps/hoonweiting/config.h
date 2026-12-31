@@ -1,0 +1,7 @@
+#pragma once
+
+#define VIAL_KEYBOARD_UID { 0x8A, 0xB8, 0xEF, 0xD8, 0xF6, 0x50, 0xE8, 0x74 }
+
+// Unlock combo for Vial: hold the two top outer keys (` and -)
+#define VIAL_UNLOCK_COMBO_ROWS { 0, 5 }
+#define VIAL_UNLOCK_COMBO_COLS { 5, 5 }
