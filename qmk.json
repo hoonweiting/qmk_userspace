@@ -1,7 +1,11 @@
 {
-    "userspace_version": "1.0",
+    "userspace_version": "1.1",
     "build_targets": [
         ["cannonkeys/link", "hoonweiting"],
-        ["sofle/rev1", "hoonweiting"]
+        ["sofle/rev1", "hoonweiting"],
+        ["kapl/rev1", "hoonweiting"],
+        ["splitkb/halcyon/elora/rev2", "hoonweiting", {"HLC_ENCODER": "1", "TARGET": "halcyon_elora_left_encoder"}],
+        ["splitkb/halcyon/elora/rev2", "hoonweiting", {"HLC_CIRQUE_TRACKPAD": "1", "TARGET": "halcyon_elora_right_trackpad"}],
+        ["ai03/altair", "hoonweiting"]
     ]
 }
