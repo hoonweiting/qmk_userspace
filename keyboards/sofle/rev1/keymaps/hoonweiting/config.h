@@ -20,3 +20,6 @@
 // Default for the tap-hold Esc key; can be changed in Vial's QMK Settings
 #undef TAPPING_TERM
 #define TAPPING_TERM 175
+
+// So the other half's screen knows when to turn off
+#define SPLIT_ACTIVITY_ENABLE
