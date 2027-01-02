@@ -42,3 +42,9 @@ const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][NUM_DIRECTIONS] = {
     [2] = { ENCODER_CCW_CW(_______, _______), ENCODER_CCW_CW(_______, _______) },
     [3] = { ENCODER_CCW_CW(_______, _______), ENCODER_CCW_CW(_______, _______) }
 };
+
+// On a cold plug-in, the RP2040 starts before the OLEDs are ready and they stay
+// dark, so give them time to power up.
+void keyboard_pre_init_user(void) {
+    wait_ms(500);
+}
