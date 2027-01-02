@@ -18,3 +18,7 @@
 
 #define RGB_MATRIX_FRAMEBUFFER_EFFECTS
 #define RGB_MATRIX_KEYPRESSES
+
+// Default for the tap-hold Esc key; can be changed in Vial's QMK Settings
+#undef TAPPING_TERM
+#define TAPPING_TERM 175

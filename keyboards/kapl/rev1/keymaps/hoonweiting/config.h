@@ -14,3 +14,7 @@
 
 // Sea Micro does not need SPLIT_USB_DETECT
 #undef SPLIT_USB_DETECT
+
+// Default for the tap-hold Esc key; can be changed in Vial's QMK Settings
+#undef TAPPING_TERM
+#define TAPPING_TERM 175

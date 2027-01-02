@@ -5,3 +5,7 @@
 // Unlock combo for Vial: hold the two top outer keys (` and -)
 #define VIAL_UNLOCK_COMBO_ROWS { 0, 5 }
 #define VIAL_UNLOCK_COMBO_COLS { 0, 6 }
+
+// Default for the tap-hold Esc key; can be changed in Vial's QMK Settings
+#undef TAPPING_TERM
+#define TAPPING_TERM 175
